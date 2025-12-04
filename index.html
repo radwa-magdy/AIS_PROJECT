@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Furniture Website</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/x-icon" href="Images/favicon.ico">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="links">
+        <a href="#Home">Home</a>
+        <a href="about.html">About</a>
+        <a href="products.html">Products</a> 
+        <a href="contact-us.html">Contact Us</a>
+        <a href="sign-in.html">Sign In</a>
+      </div>
+    </nav>
+  </header>
+
+  <div class="Main" id="Home">
+    <div class="Main-Text">
+      <h1>Discover The Best Furniture For You</h1>
+      <button id="btn" onclick="document.querySelector('#products').scrollIntoView({behavior: 'smooth'});">View More</button>
+    </div>
+  </div>
+
+  <section class="products" id="products">
+    <div class="main-txt">
+      <h2>Modern Furniture</h2>
+    </div>
+
+    <div class="product-content">
+      <div>
+         <img src="Images/dining room.jpg" alt="Dining Room">
+        <div class="product-body">
+          <h4>Dining Room</h4>
+          <p>Transform your space with our modern dining room furniture, designed to blend sleek style and comfort.</p>
+          <h5>Price: 50,000 EGP</h5>
+          <button>Order Now</button>
+        </div>
+      </div>
+
+      <div>
+        <img src="Images/download (2).jpg" alt="Bedroom">
+        <div class="product-body">
+          <h4>Bedroom</h4>
+          <p>Create your perfect retreat with our modern bedroom furniture, combining sleek design and cozy functionality.</p>
+          <h5>Price: 80,000 EGP</h5>
+          <button>Order Now</button>
+        </div>
+      </div>
+
+      <div>
+        <img src="Images/download (8).jpg" alt="Livingroom">
+        <div class="product-body">
+          <h4>Living Room</h4>
+          <p>Elevate your space with stylish, comfortable living room furniture made for every modern home.</p>
+          <h5>Price: 40,000 EGP</h5>
+          <button>Order Now</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Modern Furniture. All rights reserved.</p>
+  </footer>
+</body>
+</html>
